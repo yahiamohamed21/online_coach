@@ -9,7 +9,7 @@ import { handleApiError } from "@/lib/error-parser";
 import { useAuthStore } from "@/lib/store/auth";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { AuthGuard } from "@/components/admin/AuthGuard";
+import { AuthGuard } from "@/components/admin/layout/AuthGuard";
 
 const loginSchema = z.object({
   email: z.string().email("Invalid email address"),

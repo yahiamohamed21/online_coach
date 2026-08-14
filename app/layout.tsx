@@ -28,6 +28,8 @@ export const metadata: Metadata = {
 
 import { DarkBackground } from "@/components/ui/DarkBackground";
 
+import { Toaster } from "sonner";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -54,6 +56,7 @@ export default function RootLayout({
 
           <SplashScreen />
           <ScrollRevealProvider />
+          <Toaster theme="dark" position="bottom-right" />
           {children}
         </Providers>
       </body>
